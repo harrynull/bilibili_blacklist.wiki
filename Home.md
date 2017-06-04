@@ -32,6 +32,3 @@ bilibili的cookie只储存在浏览器本地，不在服务器保存。
     "vote": 0,
     "usage": 0
 }
-
-## TODO
-* 记录显示可能存在XSS攻击

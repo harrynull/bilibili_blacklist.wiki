@@ -11,6 +11,12 @@
    * jsonp:"jsonp"
    * csrf:""
 
+登录：利用bilibili的OAuth接口
+
+GET https://passport.bilibili.com/qrcode/getLoginUrl 获取OAuthKey和登录URL，用有cookie的浏览器打开登录URL确认登录即可。
+
+POST https://passport.bilibili.com/qrcode/getLoginInfo 参数 {"oauthKey": oauthkey} 获取登录状态。如果成功登录则带cookie的url(应该也返回了cookie)。
+
 ## 数据储存
 bilibili的cookie只储存在浏览器本地，不在服务器保存。
 
@@ -29,5 +35,3 @@ bilibili的cookie只储存在浏览器本地，不在服务器保存。
 
 ## TODO
 * 记录显示可能存在XSS攻击
-* 应用规则可能存在CSRF攻击
-* 界面美化

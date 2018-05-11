@@ -9,7 +9,7 @@
    * type:0/1/2 普通/正则/用户
    * filter:值
    * jsonp:"jsonp"
-   * csrf:""
+   * csrf: cookies["bili_jct"]
 
 登录：利用bilibili的OAuth接口
 
